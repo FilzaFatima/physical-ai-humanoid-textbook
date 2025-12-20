@@ -1,0 +1,64 @@
+.bookContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.book {
+  width: 800px;
+  height: 600px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  perspective: 1500px;
+}
+
+.cover {
+  width: 50%;
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.cover h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.coverImage {
+  width: 200px;
+  margin-bottom: 2rem;
+}
+
+
+.content {
+  width: 50%;
+  padding: 2rem;
+}
+
+.content h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 1rem;
+}
+
+.content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.content li {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
